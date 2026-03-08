@@ -1,0 +1,60 @@
+/* --- Global --- */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f7f1ce !important;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+/* --- Header --- */
+h1 {
+    font-size:25px;
+    text-align: center;
+    margin: 20px 0;
+    color: #ff6347;
+}
+
+/* --- Search Input --- */
+#searchInput {
+    width: 100%;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    margin-bottom: 15px;
+}
+
+/* --- Select Category --- */
+#category {
+    width: 100%;
+    padding: 8px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    margin-bottom: 20px;
+}
+
+/* --- Recipe Cards --- */
+#recipesRow .card {
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    background-color: #fff;
+    margin-bottom: 15px;
+}
+
+.card-img-top {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.card-body h5 {
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: #ff6347;
+}
+
+.card-body p {
+    font-size: 0.9rem;
+    margin: 2px 0;
+    color: #333;
+}

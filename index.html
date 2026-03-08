@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- main css file -->
+    <link rel="stylesheet" href="./css/style.css">
+    <!-- bootsrap css file -->
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <!-- Icons css file-->
+    <link rel="stylesheet" href="./css/all.min.css">
+</head>
+
+<body>
+    <div class="container py-5">
+
+        <h1 class="mb-4 text-center">
+            Our <span class="text-warning">Recipes</span>
+        </h1>
+
+        <!-- Search Input -->
+        <input type="text" class="form-control mb-3" id="searchInput" placeholder="Search recipes...">
+
+        <!-- Select Category -->
+        <select id="category" class="form-select mb-4">
+
+            <option value="pomegranate">pomegranate</option>
+            <option value="quince">quince</option>
+            <option value="raspberry">raspberry</option>
+            <option value="watermelon">watermelon</option>
+            <option value="pizza">pizza</option>
+            <option value="duck">duck</option>
+            <option value="rendang">rendang</option>
+            <option value="ham">ham</option>
+            <option value="bacon">bacon</option>
+            <option value="croissant">croissant</option>
+            <option value="sushi">sushi</option>
+
+
+        </select>
+
+        <!-- Recipes -->
+        <div class="row g-4" id="recipesRow"></div>
+
+    </div>
+
+
+    <!-- bootstrap script file -->
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <!-- main script file -->
+    <script src="./js/main.js"></script>
+    <!--Icons script -->
+    <script src="./js/all.min.js"></script>
+</body>
+
+</html>
